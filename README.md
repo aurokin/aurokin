@@ -12,6 +12,8 @@ handoff, and the developer experience around all of it.
 
 | Project | Focus |
 | --- | --- |
+| [control-reconstructed](https://github.com/aurokin/control-reconstructed) | Mod for Control (2019): DLSS Ray Reconstruction, frame generation, Reflex, HDR controls and stutter fixes |
+| [chrono-trigger-transfer](https://github.com/aurokin/chrono-trigger-transfer) | Chrono Trigger save converter for continuing a playthrough between SNES and Nintendo DS, with DS and Steam transfers |
 | [agentscan](https://github.com/aurokin/agentscan) | Rust CLI and daemon for discovering AI agent panes in tmux |
 | [tprompt](https://github.com/aurokin/tprompt) | Go TUI and daemon for prompt selection and tmux delivery |
 | [diffwarden](https://github.com/aurokin/diffwarden) | Agent-callable CLI for reviewing local changes, branch diffs, and commits |
